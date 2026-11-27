@@ -1,0 +1,78 @@
+# Von Hand und mit dem Agenten – Terminplaner für die THM
+
+## Aufgabe 1 – Use-Case-Diagramm
+
+- Beide Diagramme enthalten dieselben vier Akteure.
+- Meine Handzeichnung enthält acht Use-Cases, das Diagramm des Agenten elf.
+- Der Agent hat die Benachrichtigungen getrennt dargestellt.
+- Das Erzeugen der 15-Minuten-Zeitfenster ist beim Agenten ein eigener Use-Case, obwohl es ein interner Verarbeitungsschritt ist.
+- Der Agent benachrichtigt die Lehrperson auch bei einer Buchung. Dies steht nicht in Beschreibung 1.
+- Die include- und extend-Pfeile zeigen beim Agenten in die richtige Richtung.
+- Beim Agenten fehlt der ausdrückliche Erweiterungspunkt für die Warteliste.
+- Der Anmeldedienst ist in beiden Diagrammen ein externer Akteur. Der Agent hat zusätzlich die Prüfung der Anmeldung als eigenen Use-Case dargestellt.
+
+**Meine Korrektur in `usecase.puml`:** Ich habe die include-Beziehung zwischen „Zeitfenster buchen“ und „Lehrperson benachrichtigen“ entfernt, da Beschreibung 1 diese Benachrichtigung nur beim Stornieren einer Buchung verlangt.
+
+## Aufgabe 2 — Aktivitätsdiagramm
+
+<!-- Schritt 4: Was stimmte am Diagramm des Agenten nicht, und was haben
+     Sie verbessert? -->
+
+- …
+
+**Die Änderung um die Warteliste:** …
+
+<!-- Schritt 7: Hat der Agent nur ergänzt, was verlangt war? Ist die neue
+     Verzweigung richtig eingefügt? -->
+
+## Aufgabe 3 — Klassendiagramm
+
+<!-- Schritte 4 und 7: Zahl der Verstöße je Art, ohne und mit Ihren
+     Regeln. -->
+
+| Verstoß | ohne Regeln | mit Regeln |
+|---|---|---|
+| künstliche Schlüssel | … | … |
+| technische statt fachlicher Datentypen | … | … |
+| Erfundenes (Attribute, Klassen, Operationen) | … | … |
+| fehlende oder abweichende Multiplizitäten | … | … |
+| Assoziation statt Komposition | … | … |
+
+**Was die Regeln behoben haben und was nicht:** …
+
+### Meine Regeln für Datenmodelle
+
+<!-- Schritt 5: knapp und eindeutig, als Liste. Der Agent liest diesen
+     Abschnitt in Schritt 6. -->
+
+- …
+
+## Aufgabe 4 — Zustandsdiagramm
+
+<!-- Schritt 5: jede Abweichung, welche der Agent gemeldet hat, mit Ihrem
+     Urteil (berechtigt / nicht berechtigt) und einem Satz Begründung. -->
+
+| Abweichung laut Agent | Urteil | Begründung |
+|---|---|---|
+| … | … | … |
+
+## Ein System, vier Sichten
+
+<!-- Vor der nächsten Vorlesung. -->
+
+### Was kommt mehrfach vor?
+
+| Element | Use-Case | Aktivität | Klassen | Zustand |
+|---|---|---|---|---|
+| … | … | … | … | … |
+
+<!-- Je Zelle: unter welchem Namen und in welcher Form das Element dort
+     vorkommt (Akteur, Use-Case, Aktion, Klasse, Zustand …), oder „—“. -->
+
+### Wo passt es nicht zusammen?
+
+- …
+
+### Aus „Zeitfenster“ wird „Termin“
+
+**Stellen:** … in … Dateien

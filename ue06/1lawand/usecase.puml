@@ -1,0 +1,54 @@
+@startuml
+' Use-Case-Diagramm zum Terminplaner (Beschreibung 1 aus fall.md)
+title Use-Case-Diagramm — Terminplaner (Beschreibung 1)
+
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Lehrperson" as Lehrperson
+actor "Studierende" as Studierende
+actor "Sekretariat" as Sekretariat
+actor "Anmeldedienst\ndes Rechenzentrums" as Anmeldedienst
+
+rectangle "Terminplaner" {
+  usecase "Sprechstunde\nanlegen" as Anlegen
+  usecase "Zeitfenster zu 15 Minuten\nerzeugen" as ZeitfensterErzeugen
+  usecase "Zeitfenster\nbuchen" as Buchen
+  usecase "Auf Warteliste\nsetzen" as Warteliste
+  usecase "Buchung\nstornieren" as Stornieren
+  usecase "Sprechstunde\nabsagen" as Absagen
+  usecase "Buchung als iCal-Datei\nherunterladen" as ICal
+  usecase "Mit Hochschulkonto\nanmelden" as Anmelden
+  usecase "Anmeldung\nprüfen" as Pruefen
+  usecase "Lehrperson\nbenachrichtigen" as Benachrichtigen
+  usecase "Gebuchte Personen\nbenachrichtigen" as BenachrichtigenAlle
+}
+
+Lehrperson --> Anlegen
+Sekretariat --> Anlegen : für betreute Lehrende
+Lehrperson --> Absagen
+Studierende --> Buchen
+Studierende --> Stornieren
+Studierende --> ICal
+
+Anlegen ..> ZeitfensterErzeugen : <<include>>
+Anlegen ..> Anmelden : <<include>>
+Buchen ..> Anmelden : <<include>>
+Stornieren ..> Anmelden : <<include>>
+Absagen ..> Anmelden : <<include>>
+Anmelden ..> Pruefen : <<include>>
+Anmeldedienst -- Pruefen : prüft das Hochschulkonto
+
+Warteliste ..> Buchen : <<extend>>
+note right of Warteliste
+  wenn die Sprechstunde ausgebucht ist
+end note
+
+Stornieren ..> Benachrichtigen : <<include>>
+Absagen ..> BenachrichtigenAlle : <<include>>
+
+note right of Anlegen
+  Angaben: Datum, Beginn, Ende und Ort
+end note
+
+@enduml
