@@ -14,11 +14,14 @@
 **Meine Korrektur in `usecase.puml`:** Ich habe die include-Beziehung zwischen „Zeitfenster buchen“ und „Lehrperson benachrichtigen“ entfernt, da Beschreibung 1 diese Benachrichtigung nur beim Stornieren einer Buchung verlangt.
 
 ## Aufgabe 2 — Aktivitätsdiagramm
+- Beide Diagramme enthalten die Bahnen Studentin und Terminplaner.
+- Der Agent hat die Anmeldung und die Zusammenführungen richtig dargestellt.
+- Wenn das Zeitfenster bereits vergeben ist, führt der Rückpfeil wieder zur Anzeige der freien Zeitfenster.
+- Die drei parallelen Aktionen wurden mit Fork und Join richtig dargestellt.
+- Der Agent hat am Ende die zusätzliche Aktion „Buchung abgeschlossen“ eingefügt.
+- Ich habe diese Aktion entfernt, da der Endpunkt bereits das Ende der Buchung darstellt.
 
-<!-- Schritt 4: Was stimmte am Diagramm des Agenten nicht, und was haben
-     Sie verbessert? -->
 
-- …
 
 **Die Änderung um die Warteliste:** …
 
