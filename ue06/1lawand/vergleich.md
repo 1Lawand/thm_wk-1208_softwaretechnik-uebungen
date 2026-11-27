@@ -23,9 +23,8 @@
 
 
 
-**Die Änderung um die Warteliste:** …
-
-<!-- Schritt 7: Hat der Agent nur ergänzt, was verlangt war? Ist die neue
+**Die Änderung um die Warteliste:** 
+Der Agent hat die Warteliste ergänzt und den bisherigen Ablauf unverändert gelassen. Wenn die Studentin die Warteliste annimmt, wird sie auf die Warteliste gesetzt und der Ablauf endet. Bei einer Ablehnung lief der Ablauf jedoch weiter, obwohl kein Zeitfenster frei war. Deshalb habe ich auch dort einen Endpunkt ergänzt.
      Verzweigung richtig eingefügt? -->
 
 ## Aufgabe 3 — Klassendiagramm
