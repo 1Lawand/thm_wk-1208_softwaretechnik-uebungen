@@ -25,7 +25,7 @@
 
 **Die Änderung um die Warteliste:** 
 Der Agent hat die Warteliste ergänzt und den bisherigen Ablauf unverändert gelassen. Wenn die Studentin die Warteliste annimmt, wird sie auf die Warteliste gesetzt und der Ablauf endet. Bei einer Ablehnung lief der Ablauf jedoch weiter, obwohl kein Zeitfenster frei war. Deshalb habe ich auch dort einen Endpunkt ergänzt.
-     Verzweigung richtig eingefügt? -->
+
 
 ## Aufgabe 3 — Klassendiagramm
 
@@ -34,20 +34,26 @@ Der Agent hat die Warteliste ergänzt und den bisherigen Ablauf unverändert gel
 
 | Verstoß | ohne Regeln | mit Regeln |
 |---|---|---|
-| künstliche Schlüssel | … | … |
-| technische statt fachlicher Datentypen | … | … |
-| Erfundenes (Attribute, Klassen, Operationen) | … | … |
-| fehlende oder abweichende Multiplizitäten | … | … |
-| Assoziation statt Komposition | … | … |
+| künstliche Schlüssel | 0 | 0 |
+| technische statt fachlicher Datentypen | 0 | 0 |
+| Erfundenes (Attribute, Klassen, Operationen) | 0 | 0 |
+| fehlende oder abweichende Multiplizitäten | 0 | 0 |
+| Assoziation statt Komposition | 0 | 0 |
 
-**Was die Regeln behoben haben und was nicht:** …
+**Was die Regeln behoben haben und was nicht:** Das erste Klassendiagramm enthielt bereits keine eindeutigen Verstöße. Auch das zweite Diagramm hält die Regeln ein. Die Klassen, Attribute, Datentypen und Multiplizitäten sind gleich geblieben. Lediglich eine Beziehungsbezeichnung wurde geändert. Die Regeln haben daher keine wesentliche Verbesserung gebracht.
 
 ### Meine Regeln für Datenmodelle
 
-<!-- Schritt 5: knapp und eindeutig, als Liste. Der Agent liest diesen
-     Abschnitt in Schritt 6. -->
+|- Keine künstlichen Schlüssel oder IDs hinzufügen.
+- Nur fachliche Datentypen wie Kennung, Datum, Uhrzeit und Raum verwenden.
+- Keine zusätzlichen Klassen, Attribute oder Operationen erfinden.
+- Multiplizitäten an beiden Enden jeder Assoziation angeben.
+- Komposition verwenden, wenn ein Teil ohne das Ganze nicht existieren kann.
+- Generalisierung bei gemeinsamen Eigenschaften verwenden.
+- Die Begriffe aus der Aufgabenbeschreibung beibehalten.
+- Keine Operationen modellieren.
 
-- …
+
 
 ## Aufgabe 4 — Zustandsdiagramm
 
