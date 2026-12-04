@@ -71,21 +71,47 @@ Die Vorschau in VS Code blieb leer. Das Diagramm konnte jedoch im Mermaid Live E
 
 ## Ein System, vier Sichten
 
-<!-- Vor der nächsten Vorlesung. -->
-
 ### Was kommt mehrfach vor?
 
 | Element | Use-Case | Aktivität | Klassen | Zustand |
 |---|---|---|---|---|
-| … | … | … | … | … |
-
-<!-- Je Zelle: unter welchem Namen und in welcher Form das Element dort
-     vorkommt (Akteur, Use-Case, Aktion, Klasse, Zustand …), oder „—“. -->
+| Zeitfenster | Zeitfenster buchen und erzeugen (Use-Cases) | Zeitfenster auswählen und prüfen (Aktionen) | Klasse Zeitfenster | frei, gebucht, gesperrt, abgesagt, wahrgenommen, verfallen |
+| Sprechstunde | Sprechstunde anlegen und absagen (Use-Cases) | Sprechstunde auswählen (Aktion) | Klasse Sprechstunde | Sprechstunde absagen (Ereignis) |
+| Lehrperson | Akteur Lehrperson | Lehrperson benachrichtigen (Aktion) | Klasse Lehrperson | – |
+| Studierende | Akteur Studierende | Partition Studentin | Klasse Studierende | – |
+| Buchung | Buchung stornieren und herunterladen (Use-Cases) | Buchung eintragen (Aktion) | Klasse Buchung | buchen und stornieren (Ereignisse) |
+| Hochschulkonto | Mit Hochschulkonto anmelden (Use-Case) | Mit Hochschulkonto anmelden (Aktion) | Klasse Hochschulkonto | – |
+| Sekretariat | Akteur Sekretariat | – | Klasse Sekretariat | – |
+| Warteliste | Auf Warteliste setzen (Use-Case) | Warteliste anbieten und Studentin auf Warteliste setzen (Aktionen) | – | – |
+| Benachrichtigung | Lehrperson und gebuchte Personen benachrichtigen (Use-Cases) | Lehrperson benachrichtigen (Aktion) | – | – |
+| iCal-Datei | Buchung als iCal-Datei herunterladen (Use-Case) | Bestätigung mit iCal-Datei senden (Aktion) | – | – |
+| Terminplaner | Systemgrenze | Partition Terminplaner | – | – |
 
 ### Wo passt es nicht zusammen?
 
-- …
+- Im Use-Case-Diagramm wird die Lehrperson beim Stornieren benachrichtigt. Im Aktivitätsdiagramm wird sie auch beim Buchen benachrichtigt.
+- Im Use-Case-Diagramm können Studierende die iCal-Datei herunterladen. Im Aktivitätsdiagramm wird sie automatisch zugesendet.
+- Die Warteliste kommt im Use-Case- und Aktivitätsdiagramm vor, fehlt aber im Klassendiagramm.
+- Das Sperren und Freigeben eines Zeitfensters wird im Zustandsdiagramm dargestellt, fehlt aber im Use-Case-Diagramm.
+- Im Klassendiagramm besitzt das Zeitfenster keine eigenen Attribute für Beginn, Ende oder Zustand. Diese Informationen spielen jedoch in anderen Diagrammen eine Rolle.
+- Im Use-Case- und Klassendiagramm wird die Bezeichnung „Studierende“ verwendet. Im Aktivitätsdiagramm heißt die Partition „Studentin“.
+- Die Beziehung zwischen Buchung und Studierenden heißt im ersten Klassendiagramm „stammt von“ und im zweiten „nennt“.
+
+Nicht alle Unterschiede sind direkte Widersprüche. Die Diagramme betrachten dasselbe System aus verschiedenen Perspektiven und zeigen unterschiedliche Details.
 
 ### Aus „Zeitfenster“ wird „Termin“
 
-**Stellen:** … in … Dateien
+| Datei | Anzahl der Vorkommen |
+|---|---:|
+| usecase.puml | 4 |
+| aktivitaet.puml | 8 |
+| klassen.md | 3 |
+| klassen-regeln.md | 3 |
+| zustand.md | 0 |
+| Gesamt | 18 |
+
+Bei einer Umbenennung von „Zeitfenster“ in „Termin“ müssten insgesamt 18 Stellen in vier digitalen Diagrammdateien angepasst werden.
+
+Dabei müssten auch zusammengesetzte Begriffe, Pluralformen und interne Bezeichner berücksichtigt werden. Die Handzeichnungen müssten ebenfalls auf die neue Bezeichnung überprüft werden.
+
+Die Untersuchung zeigt, dass eine Änderung eines Begriffs Auswirkungen auf mehrere Modelle desselben Systems haben kann.
