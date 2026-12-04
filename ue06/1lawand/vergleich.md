@@ -57,12 +57,17 @@ Der Agent hat die Warteliste ergänzt und den bisherigen Ablauf unverändert gel
 
 ## Aufgabe 4 — Zustandsdiagramm
 
-<!-- Schritt 5: jede Abweichung, welche der Agent gemeldet hat, mit Ihrem
-     Urteil (berechtigt / nicht berechtigt) und einem Satz Begründung. -->
+Der Agent hat das Zustandsdiagramm anhand von Beschreibung 4 und der UML-Notation überprüft. Dabei wurden keine Abweichungen festgestellt.
+
+Ich stimme dem Ergebnis zu, da alle beschriebenen Zustände, Übergänge und Bedingungen berücksichtigt wurden.
+
+Es waren daher keine Korrekturen am Zustandsdiagramm notwendig.
+
+Die Vorschau in VS Code blieb leer. Das Diagramm konnte jedoch im Mermaid Live Editor erfolgreich dargestellt werden.
 
 | Abweichung laut Agent | Urteil | Begründung |
 |---|---|---|
-| … | … | … |
+| Keine Abweichungen | Zustimmung | Alle beschriebenen Zustände, Übergänge und Bedingungen wurden berücksichtigt. |
 
 ## Ein System, vier Sichten
 
